@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue">#5B7BFE</color>
+    <color name="Dark">#080E1E</color>
+    <color name="Opa60">#080E1E99</color>
+    <color name="deep_blue">#410FA3</color>
+    <color name="light_orange">#FFF6EB</color>
+    <color name="orange">#F76400</color>
+    <color name="red">#D6185D</color>
+    <color name="DarkLighter">#363B44</color>
+    <color name="opa5">#080E1E0D</color>
+</resources>
